@@ -2,6 +2,8 @@ from pathlib import Path
 import re
 import unicodedata
 
+# LIBRERIAS: STREAMLIT PARA LA INTERFAZ, PANDAS PARA LOS DATOS,
+# ALTAIR PARA LAS GRAFICAS Y SCIKIT-LEARN PARA ENTRENAR Y EVALUAR EL MODELO.
 import altair as alt
 import pandas as pd
 import streamlit as st
@@ -632,7 +634,8 @@ with st.container(border=True, key="search-card"):
             st.session_state["resultado_tipo"],
         )
 
-# Estas gráficas ayudan a explicar tanto los datos como los aciertos y errores del modelo.
+# EDA: ANALISIS EXPLORATORIO DE DATOS; SE MUESTRA LA CANTIDAD DE EJEMPLOS POR CATEGORIA.
+# EVALUACION DEL MODELO: EXACTITUD, ACIERTOS/ERRORES Y MATRIZ DE CONFUSION.
 with st.expander("📊 Ver análisis de datos y evaluación del modelo"):
     st.caption("Estos gráficos muestran una evaluación fija sobre ejemplos reservados. No cambian al consultar un residuo nuevo.")
     st.subheader("Ejemplos disponibles por categoría")
